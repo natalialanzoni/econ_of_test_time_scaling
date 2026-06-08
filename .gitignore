@@ -1,0 +1,20 @@
+# Pipeline outputs (large, regenerated)
+reasoning-importance/results/
+
+# SLURM artifacts
+slurm-*.out
+slurm-*.err
+*.log
+bump_submit.log
+tx_check.*
+
+# Inspection scratch
+results_inspection/
+
+# Archived smoke runs
+archive/
+
+# Temp files
+*.swp
+__pycache__/
+*.pyc

@@ -1,0 +1,22 @@
+# Dependencies for the extract_mvt pipeline.
+# Install into the mvt conda env:  pip install -r requirements.txt
+
+# Core ML stack (already in the mvt env; listed for reproducibility)
+torch
+transformers
+datasets
+huggingface-hub
+accelerate
+
+# Numerical / scientific
+numpy
+scipy
+scikit-learn
+tqdm
+
+# Plotting (distribution_report.py)
+matplotlib
+seaborn
+
+# vLLM (Phase 2 optimization; install when ready to swap backends)
+# vllm

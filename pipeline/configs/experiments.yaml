@@ -1,0 +1,25 @@
+# Matrix of (model, dataset, n_problems, n_samples) to run.
+# Add a new row to expand the sweep. Models must be registered in
+# reasoning-importance/consts.py:MODEL_NAME_TO_ID_PATH; datasets in DATASET_REGISTRY.
+#
+# A trivial driver can iterate this list and invoke ./run_experiment.sh per row,
+# or submit one slurm job per row.
+
+experiments:
+  - model_name: DeepSeek-R1-Distill-Llama-8B
+    dataset: aime-2024
+    n_problems: 15
+    n_samples: 80
+    step2_seed: 42
+
+  # Examples for later — uncomment / add when ready:
+  # - model_name: DeepSeek-R1-Distill-Qwen-7B
+  #   dataset: aime-2024
+  #   n_problems: 15
+  #   n_samples: 80
+  #   step2_seed: 42
+  # - model_name: DeepSeek-R1-Distill-Llama-8B
+  #   dataset: harp-standard
+  #   n_problems: 15
+  #   n_samples: 80
+  #   step2_seed: 42

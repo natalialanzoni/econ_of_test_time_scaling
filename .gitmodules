@@ -1,0 +1,3 @@
+[submodule "reasoning-importance"]
+	path = reasoning-importance
+	url = https://github.com/natalialanzoni/extract_min_trace.git
