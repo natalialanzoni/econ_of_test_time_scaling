@@ -1,20 +1,25 @@
 # Dependencies for the extract_mvt pipeline.
-# Install into the mvt conda env:  pip install -r requirements.txt
+# Recommended setup (Python 3.11 conda env):
+#   conda create -n mvt python=3.11 -y && conda activate mvt
+#   pip install -r requirements.txt
 
-# Core ML stack (already in the mvt env; listed for reproducibility)
-torch
-transformers
-datasets
-huggingface-hub
-accelerate
+# Core ML stack
+torch>=2.0
+# transformers must be >=4.57 for Olmo-3 architecture support (KeyError: 'olmo3' below).
+transformers>=4.57
+datasets>=2.0
+huggingface-hub>=0.20
+accelerate>=1.0
 
 # Numerical / scientific
 numpy
-scipy
-scikit-learn
+# sympy>=1.13 is required by the patched cot_utils.py matcher (mathematical equivalence fallback).
+sympy>=1.13
+scipy>=1.10
+scikit-learn>=1.3
 tqdm
 
-# Plotting (distribution_report.py)
+# Plotting (distribution_report.py, analysis.py)
 matplotlib
 seaborn
 
